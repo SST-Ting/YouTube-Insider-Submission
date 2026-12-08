@@ -1,0 +1,11 @@
+# Copy to backend/.dev.vars. Never put these in VITE_ variables.
+# Selected Cloud project. Never apply schemas without explicit approval.
+SUPABASE_URL=https://zbplsdavruqlmybfmcuk.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=
+SESSION_SECRET=
+YOUTUBE_API_KEY=
+DEEPSEEK_API_KEY=
+# Operational switch; no approval flag is required.
+AI_ANALYSIS_ENABLED=true
+APP_ORIGIN=http://127.0.0.1:5173
+DEEPSEEK_MODEL=deepseek-flash

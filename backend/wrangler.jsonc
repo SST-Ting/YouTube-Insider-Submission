@@ -1,0 +1,25 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "youtube-insider-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "vars": {
+    "APP_ORIGIN": "http://127.0.0.1:5173",
+    "AI_ANALYSIS_ENABLED": "true",
+    "DEEPSEEK_MODEL": "deepseek-flash"
+  },
+  "queues": {
+    "producers": [
+      { "binding": "TASKS", "queue": "youtube-insider-imports" },
+      { "binding": "AI_TASKS", "queue": "youtube-insider-tasks" }
+    ],
+    "consumers": [
+      { "queue": "youtube-insider-imports", "max_batch_size": 1, "max_batch_timeout": 1, "max_retries": 3, "max_concurrency": 5 },
+      { "queue": "youtube-insider-tasks", "max_batch_size": 1, "max_batch_timeout": 1, "max_retries": 3, "max_concurrency": 5 }
+    ]
+  },
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,7 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "youtube-insider",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-10-30",
+  "vars": { "SUPABASE_FUNCTION_URL": "https://zbplsdavruqlmybfmcuk.supabase.co/functions/v1/research-api" }
+}

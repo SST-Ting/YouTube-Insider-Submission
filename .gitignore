@@ -1,0 +1,54 @@
+node_modules/
+dist/
+dist-*/
+coverage/
+
+# Playwright and test output. Generic patterns: the configs gain new variants
+# (e.g. test-results-probe, playwright-report-debug) faster than an explicit list
+# gets updated, and a leaked variant puts screenshots into the repo.
+playwright-report*/
+test-results*/
+
+.env
+.env.local
+.env.*.local
+
+supabase/.temp/
+
+android/local.properties
+android/.gradle/
+android/**/build/
+
+# playwright-cli scratch. Its output dir is configured globally
+# (~/.playwright/cli.config.json) to a location outside this repo; this entry
+# only catches a project-level override or a stale run.
+.playwright-cli/
+
+# Windows device-name accident: a `> nul` redirect on this shell creates a real
+# file called "nul" instead of discarding output.
+/nul
+
+# Local deployment credentials and generated evidence.
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+**/.dev.vars
+backend/.cloud-setup.local.json
+**/.dev.vars.*
+!**/.dev.vars.example
+supabase/.branches/
+supabase/functions/_shared/research.js
+supabase/functions/_shared/revision.json
+# Local operational evidence (may contain credentials).
+artifact/
+artifacts/
+tmp/
+*.log
+.env.*
+!.env.example
+
+# Local course references and notes; keep these on disk.
+/11.1-Present/
+/present/
+/YouTube-Insider_note.txt

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Maya Lee">
+  <rect width="128" height="128" rx="64" fill="#f3e8ff"/><path d="M36 57c-4-30 10-43 29-43 22 0 36 17 31 48l-8 25H42Z" fill="#3b2635"/>
+  <circle cx="64" cy="54" r="26" fill="#dfae8d"/><path d="M37 50c4-26 18-36 33-34 14 2 22 11 25 26-15 2-27-3-37-14-3 11-10 18-21 22Z" fill="#3b2635"/>
+  <path d="M18 128c5-29 22-44 46-44s42 15 46 44" fill="#8b5cf6"/><circle cx="55" cy="55" r="2"/><circle cx="74" cy="55" r="2"/><path d="M56 68c5 4 11 4 16 0" fill="none" stroke="#8a513d" stroke-width="2" stroke-linecap="round"/>
+</svg>
